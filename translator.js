@@ -12,7 +12,7 @@ if(languageCode === "es") {
     greeting = 'Hallo, Welt';
 
 } else {
-    greeting = 'Hello, World';
+    greeting = 'Hello, World!';
 }
 
 console.log(greeting);
