@@ -1,0 +1,1 @@
+this complex A JavaScript function that simulates fetching user data, simplifies it by extracting names and company names, and logs the result. The function uses Promises and async/await syntax. It demonstrates data processing and transformation. The output is a simplified user object array.
